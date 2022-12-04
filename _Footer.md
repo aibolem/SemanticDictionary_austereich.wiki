@@ -1,0 +1,1 @@
+[Writing $ume₽ian](https://omniglot.com/writing/sumerian.htm)
