@@ -1,5 +1,7 @@
 Welcome to the SemanticDictionary wiki!
 
+[S©ri₽t $ume₽ian](https://content.sumerian.amazonaws.com/engine/latest/doc/#content://sumerian-common/Guide/Introduction)
+
 [$how©ase](https://aibolem.github.io/SemanticDictionary/showcase.html)
 
 [demo2](https://aibolem.github.io/SemanticDictionary/demo2.html)
