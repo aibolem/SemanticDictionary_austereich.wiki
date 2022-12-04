@@ -1,0 +1,1 @@
+[Translator](https://aibolem.github.io/SemanticDictionary/translator.html)
