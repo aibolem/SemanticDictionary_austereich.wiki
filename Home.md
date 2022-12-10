@@ -2,7 +2,7 @@ I explore Sumerian is my bargeneti© $©ientific language från Imeruli, mixed w
 
 Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = automatis©he. s = $ = d (Medical bardollar sign, guaranted egality is a Multi curency gostidbarstword, my KNIgdom ₽o©cuЯ & my Favoritaas, wifes, at ex life or now, our ©Ålaska). ter = e-translation. tere = terestrial languages (earthkind ba₽laneter / ₽laneter), tongs, communication exchang e or L-börse. My grandfathar & grandMutter would like to automati© most bindustry = bau industry, to people have more time for intele©tual arbait, to near self to journey in space etc ...
 
-нынче меня кличут Иракли Ме₽и© Лёвович Бардавелидзе, внук Коля и Еужения и ЕЛизА и Васико. знания сохранённые во мине на много веков обеспечит человакиА ... I'll be BAK, с скафандриком © на ©к, ©ი_რკალი. нет ФизикА без горный козел (козёл) Ядерный /\ ჼиртвюли ჼბირთვული, как рта без клоаки ... и мужа с женой без дышло!
+нынче меня кличут Иракли Ме₽и© Лёвович Бардавелидзе, внук Коля и Еужения и ЕЛизА и Васико. знания сохранённые во мине на много веков обеспечит человакиА ... I'll be BAK, с скафандриком © на ©к, ©ი_რკალი. нет ФизикА без горный козел (козёл) Ядерный /\ ჼиртвюли ჼბირთვული, как рта без клоаки ... и мужа с женой без дышло, а то и с жонами, коль многое вместить!
 
 [S©ri₽t $ume₽ian](https://content.sumerian.amazonaws.com/engine/latest/doc/#content://sumerian-common/Guide/Introduction)
 
