@@ -1,1 +1,1 @@
-[Translator](https://aibolem.github.io/SemanticDictionary/translator.html)
+[Translator](https://aibolem.github.io/SemanticDictionary_austereich/translator.html)
