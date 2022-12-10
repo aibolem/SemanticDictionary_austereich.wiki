@@ -1,4 +1,4 @@
-Welcome to the SemanticDictionary wiki!
+Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = automatis©he. s = $ = d (Medical bardollar sign, guaranted egality is a Multi curency gostidbarstword, my KNIgdom ₽o©cuЯ & my Favoritaas, wifes, at ex life or now, our ©Ålaska). ter = e-translation. tere = terestrial languages (earthkind ba₽laneter / ₽laneter), tongs, communication exchange or L-börse. My grandfathar & grandMutter would like to automati© most bindustry = bau industry, to people have more time for intele©tual arbait, to near self to journey in space etc ...
 
 [S©ri₽t $ume₽ian](https://content.sumerian.amazonaws.com/engine/latest/doc/#content://sumerian-common/Guide/Introduction)
 
