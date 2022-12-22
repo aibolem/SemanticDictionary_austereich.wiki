@@ -24,3 +24,24 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 [©uneistrokeorder](https://aibolem.github.io/SemanticDictionary_austereich/cuneistrokeorder.html)
 
 [©uneifontexample](https://aibolem.github.io/SemanticDictionary_austereich/cuneifontexample.html)
+
+Sumerian Circular Segment Coefficients and Calculator Demo Example
+
+https://wiki.tcl-lang.org/page/Sumerian+Circular+Segment+Coefficients+and+Calculator+Demo+Example
+
+https://wiki.tcl-lang.org/page/Sumerian+Circular+Segment+Coefficients+and+Calculator+Demo+Example#694a3883c61f085a01790aa8ec18a43f5df00e0e4d08fb6b665dbe2a6ee23340
+
+
+Canvas used in code
+
+https://github.com/aibolem/canvas2image
+
+
+https://observablehq.com/@mbostock
+
+
+https://www.google.com/search?q=dubnium+bor&source=lmns&bih=494&biw=1093&hl=en-GB&sa=X&ved=2ahUKEwjq45ngtIr8AhXhUKQEHfI8DMsQ_AUoAHoECAEQAA
+
++ TENg +
+
+https://www.nature.com/articles/s41587-021-00866-y
