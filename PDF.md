@@ -20,3 +20,6 @@ https://dn-works.com/wp-content/uploads/2023/UFAS010223/Preview.pdf
 http://oracc.museum.upenn.edu/doc/help/visitingoracc/fonts/
 
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/9fb38081-85b0-459e-9e7c-61fa11260f1e)
+
+
+sönst im PDF pärm
