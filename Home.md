@@ -6,11 +6,20 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 ირაკლი.ბარდაველიძე как оно и änn пишеться правильн²о®
 
+
+[translator.html](https://aibolem.github.io/SemanticDictionary_austereich/translator.html)
+
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/056268c4-d350-4836-b309-2682355e7878)
+
+
 [S©ri₽t $ume₽ian](https://content.sumerian.amazonaws.com/engine/latest/doc/#content://sumerian-common/Guide/Introduction)
 
 [$how©ase](https://aibolem.github.io/SemanticDictionary_austereich/showcase.html)
 
 [demo2](https://aibolem.github.io/SemanticDictionary_austereich/demo2.html)
+
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/b43452d2-3ab2-465f-ab69-ff8349353309)
+
 
 [Ag](https://aibolem.github.io/SemanticDictionary_austereich/ag.html)
 
