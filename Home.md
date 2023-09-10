@@ -32,6 +32,9 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 [©uneistrokeorder](https://aibolem.github.io/SemanticDictionary_austereich/cuneistrokeorder.html)
 
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/084bdc7f-e11d-465c-8560-340063685d99)
+
+
 [©uneifontexample](https://aibolem.github.io/SemanticDictionary_austereich/cuneifontexample.html)
 
 https://github.com/barionleg/Semantic-Role-Labeler_austereich
