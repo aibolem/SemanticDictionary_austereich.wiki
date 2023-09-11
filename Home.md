@@ -68,6 +68,9 @@ https://wiki.tcl-lang.org/page/Sumerian+Circular+Segment+Coefficients+and+Calcul
 Canvas used in code
 
 https://github.com/aibolem/canvas2image
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/9acb2179-f40e-4068-9f20-a702a29b138d)
+
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/4014ae71-b31e-497f-92bf-897bd6aae00e)
 
 
 https://observablehq.com/@mbostock
