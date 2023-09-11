@@ -85,3 +85,6 @@ https://www.google.com/search?q=dubnium+bor&source=lmns&bih=494&biw=1093&hl=en-G
 + TENg +
 
 https://www.nature.com/articles/s41587-021-00866-y
+
+
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/00f82f3b-ed9a-4c65-bab8-95dbd83ac8b5)
