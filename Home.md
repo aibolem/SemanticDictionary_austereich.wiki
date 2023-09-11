@@ -82,6 +82,9 @@ EKIM BOCTO©K
 
 https://www.google.com/search?q=dubnium+bor&source=lmns&bih=494&biw=1093&hl=en-GB&sa=X&ved=2ahUKEwjq45ngtIr8AhXhUKQEHfI8DMsQ_AUoAHoECAEQAA
 
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/61a567ad-5345-4465-90d0-099633cb1bb1)
+
+
 + TENg +
 
 https://www.nature.com/articles/s41587-021-00866-y
