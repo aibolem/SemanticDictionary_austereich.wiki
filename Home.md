@@ -39,6 +39,7 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 ©reate font nåtӨ
 [e](https://aibolem.github.io/SemanticDictionary_austereich/e.html)
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/87080bfb-3d56-4acd-9cad-ea184a4bd7b7)
 
 [©uneistrokeorder](https://aibolem.github.io/SemanticDictionary_austereich/cuneistrokeorder.html)
 
