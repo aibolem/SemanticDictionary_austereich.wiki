@@ -49,6 +49,10 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 [©uneifontexample](https://aibolem.github.io/SemanticDictionary_austereich/cuneifontexample.html)
 
 https://github.com/barionleg/Semantic-Role-Labeler_austereich
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/8e5c197c-9ea3-47bb-995b-a2a8f96027ab)
+
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/2ebd5f4e-a2b0-406c-ad5d-101a3a7dc3d9)
+
 
 Sumerian Circular Segment Coefficients and Calculator Demo Example
 
