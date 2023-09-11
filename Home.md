@@ -31,8 +31,9 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/19fa76b9-d1f7-4c7f-b565-8d40d885f27c)
 
-
 [il](https://aibolem.github.io/SemanticDictionary_austereich/il.html)
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/af21883f-d505-441a-aae7-b6c79c82ff29)
+
 
 [Wordmap](https://aibolem.github.io/SemanticDictionary_austereich/wordmap.html)
 
