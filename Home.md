@@ -57,6 +57,10 @@ https://github.com/barionleg/Semantic-Role-Labeler_austereich
 Sumerian Circular Segment Coefficients and Calculator Demo Example
 
 https://wiki.tcl-lang.org/page/Sumerian+Circular+Segment+Coefficients+and+Calculator+Demo+Example
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/d7838675-075c-4b74-a849-d4cd07571e6e)
+
+https://barionleg.github.io/sunburst-radar-chart-workspace/koef/index.html
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/619fde7c-c13d-4134-b754-c551b043d9f2)
 
 https://wiki.tcl-lang.org/page/Sumerian+Circular+Segment+Coefficients+and+Calculator+Demo+Example#694a3883c61f085a01790aa8ec18a43f5df00e0e4d08fb6b665dbe2a6ee23340
 
