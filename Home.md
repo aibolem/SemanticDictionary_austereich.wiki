@@ -75,6 +75,10 @@ https://github.com/aibolem/canvas2image
 
 https://observablehq.com/@mbostock
 
+EKIM BOCTO©K
+![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/3038d69a-eb9b-42d3-9c4d-8ca493713829)
+
+
 
 https://www.google.com/search?q=dubnium+bor&source=lmns&bih=494&biw=1093&hl=en-GB&sa=X&ved=2ahUKEwjq45ngtIr8AhXhUKQEHfI8DMsQ_AUoAHoECAEQAA
 
