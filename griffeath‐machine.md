@@ -1,5 +1,5 @@
 რა ასსოციაციებს იწვევს ჩემში მშობლიურ base64ში გადაყვანილი image, რომელიც იწყებს cellular automata diffusion's? ... [თუნდაც სახატავი ვერკტუგი verktyg ტვინის მონსტერის mönster = узор  გამოსახვას, რომელსაც გარკვეული ფუნქცია აკისრია, ](https://github.com/barionleg/reaction-diffusion)
-
+https://barionleg.github.io/reaction-diffusion/
 
 https://github.com/barionleg/griffeath-machine
 
