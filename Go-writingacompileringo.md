@@ -1,3 +1,6 @@
+ამ ყოლიფერს შვორის არის რაცხა, რაც აკავშუნებს და უმფრო მეტია ვინდრე გვგონიაჼ, მააშ!
+
+
 https://aibolem.github.io/conlanging-solresol-austereich/writing_acompile_ringo/writingacompileringo.docx.html
 
 Torsten Ball
