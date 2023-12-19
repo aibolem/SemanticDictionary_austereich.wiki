@@ -1,0 +1,6 @@
+https://aibolem.github.io/conlanging-solresol-austereich/writing_acompile_ringo/writingacompileringo.docx.html
+
+Torsten Ball
+
+[![image](https://github.com/aibolem/conlanging-solresol-austereich/assets/102619282/5613ac37-1c00-42d0-b183-73c57170460b) ](https://aibolem.github.io/conlanging-solresol-austereich/writing_acompile_ringo/writingacompileringo.docx.html)https://aibolem.github.io/conlanging-solresol-austereich/writing_acompile_ringo/writingacompileringo.docx.html
+
