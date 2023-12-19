@@ -6,4 +6,7 @@ https://breedbros.com/2022/02/article-on-lab-lactic-acid-bacteria/
 
 [hexanoate](https://pubchem.ncbi.nlm.nih.gov/compound/Hexanoate)
 
+![Hexanoate_Conformer3D_large](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/0bbbcd5d-ff1f-487a-9ff2-88dc56755f77)
+
+
 
