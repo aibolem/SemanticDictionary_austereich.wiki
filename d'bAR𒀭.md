@@ -1,5 +1,7 @@
 https://aibolem.github.io/conlanging-solresol-austereich/bARdo/GRAMMAR%20OF%20SOLRESOL.html
 
+non tested files: https://aibolem.github.io/conlanging-solresol-austereich/bARdo/solresol_II/GRAMMAR%20OF%20SOLRESOL.htm
+
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/43f57dbd-d2ff-4aa9-a2e6-fb962e060ee6)
 
 https://aibolem.github.io/conlanging-solresol-austereich/bARdo/ladosi_ru.html
@@ -15,3 +17,6 @@ https://aibolem.github.io/conlanging-solresol-austereich/bARdo/solrela_f.html
 
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/67abfc4c-7996-4507-a4c3-de95b1e333fd)
 
+# comparot
+
+https://aibolem.github.io/conlanging-solresol-austereich/bARdo/solresol_II/comparot/index.htm
