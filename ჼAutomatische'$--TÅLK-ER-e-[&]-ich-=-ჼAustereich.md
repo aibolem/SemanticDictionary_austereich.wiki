@@ -38,7 +38,7 @@ choose language of your speech engine voice
 
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/42b9c0a1-dc16-4a58-9a59-268d3078bcd8)
 
-Play, pause, stopp
+Play, pause, stoppa hellst
 
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/19b431ca-098a-4fb1-ad7f-f4ebc962c78d)
 
