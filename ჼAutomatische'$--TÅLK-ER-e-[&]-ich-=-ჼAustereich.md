@@ -8,7 +8,7 @@ ha det bra!
 
 mvh Aibolem barionleg 
 
-kod för Auto®'© tålkning im pärm talk och hier:
+kod för Auto®'© tålkning im pärm PdF:
 
 
  <div id="google_translate_element"></div>
@@ -28,7 +28,7 @@ ________________________________________________________________________________
 ________________________________________________________________________________________________________________________________
 
 
-kod för uppspelning, med logos mm im pärmet 'play'.
+kod för uppspelning, med logos mm im pärmet 'PdF'.
 
 
 
