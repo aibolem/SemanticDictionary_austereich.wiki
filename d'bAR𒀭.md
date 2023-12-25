@@ -1,6 +1,6 @@
 
 
-Д'вA₽AнДOm_generaтвА℞_STAR$вА₽Д©
+d'bAR𒀭enerator STAR$_WÅRd© & Д'вA₽AнДOm_generaтвА℞_STAR$вА₽Д©
 
 https://aibolem.github.io/conlanging-solresol-austereich/bARdo/GRAMMAR%20OF%20SOLRESOL.html
 
