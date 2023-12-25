@@ -1,3 +1,7 @@
+
+
+Д'вA₽AнДOm_generaтвА℞_STAR$вА₽Д©
+
 https://aibolem.github.io/conlanging-solresol-austereich/bARdo/GRAMMAR%20OF%20SOLRESOL.html
 
 non tested files: https://aibolem.github.io/conlanging-solresol-austereich/bARdo/solresol_II/GRAMMAR%20OF%20SOLRESOL.htm
