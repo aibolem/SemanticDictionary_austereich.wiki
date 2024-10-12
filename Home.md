@@ -41,6 +41,15 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 [e](https://aibolem.github.io/SemanticDictionary_austereich/e.html)
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/87080bfb-3d56-4acd-9cad-ea184a4bd7b7)
 
+changed code at row ~19
+
+`                Canvas2Image.saveAsPNG(canvas);
+`
+to
+
+`                Canvas2Image.saveAsSVg(canvas);
+`
+
 [©uneistrokeorder](https://aibolem.github.io/SemanticDictionary_austereich/cuneistrokeorder.html)
 
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/084bdc7f-e11d-465c-8560-340063685d99)
