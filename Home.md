@@ -57,6 +57,17 @@ to
 
 [©uneifontexample](https://aibolem.github.io/SemanticDictionary_austereich/cuneifontexample.html)
 
+<html>
+<body>
+<!--StartFragment--><h1 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Modified transliteration to cuneiform</h1><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">How does it work?</span><ul style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li>Cuneiform sign variants can be created using the PaleoCodage encoding which can be tested<span> </span><a href="https://aibolem.github.io/SemanticDictionary/cuneistrokeorder.html">here</a></li><li>PaleoCodage cuneiform sign variants get a distinct ID which is used to identify the character.</li><li>IDs are used as teh basis for the modified transliteration</li><li>A WOFF font is generated and included in this homepage so that the transliteration can be converted to cuneiform</li></ul><span style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">Example transliteration:</span>
+TAB_v1 | TAB_v1
+-- | --
+
+
+<h2 style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Frequently Asked Questions</h2><ol style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li>What happens when I copy the character? The modified transliteration is copied</li><li>I want to copy the unicode representation of the cuneiform character! : No problem! We provide a shortcut for this in JavaScript!</li><li>Can I convert the modified transliteration to a common transliteration? Certainly, but not the other way around</li><li>How does the modified transliteration differ from the common transliteration? Sign variant information is appended using v-Suffixes</li></ol><!--EndFragment-->
+</body>
+</html>
+
 https://github.com/barionleg/Semantic-Role-Labeler_austereich
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/8e5c197c-9ea3-47bb-995b-a2a8f96027ab)
 
@@ -100,3 +111,16 @@ https://www.nature.com/articles/s41587-021-00866-y
 
 
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/00f82f3b-ed9a-4c65-bab8-95dbd83ac8b5)
+Modified transliteration to cuneiform
+How does it work?
+Cuneiform sign variants can be created using the PaleoCodage encoding which can be tested [here](https://aibolem.github.io/SemanticDictionary/cuneistrokeorder.html)
+PaleoCodage cuneiform sign variants get a distinct ID which is used to identify the character.
+IDs are used as teh basis for the modified transliteration
+A WOFF font is generated and included in this homepage so that the transliteration can be converted to cuneiform
+Example transliteration:
+TAB_v1	TAB_v1
+Frequently Asked Questions
+What happens when I copy the character? The modified transliteration is copied
+I want to copy the unicode representation of the cuneiform character! : No problem! We provide a shortcut for this in JavaScript!
+Can I convert the modified transliteration to a common transliteration? Certainly, but not the other way around
+How does the modified transliteration differ from the common transliteration? Sign variant information is appended using v-Suffixes
