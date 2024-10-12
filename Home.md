@@ -21,9 +21,9 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 
 
-[demo2](https://aibolem.github.io/SemanticDictionary_austereich/demo2.html)
+[demo2 input by drawing or 🔤 letters](https://aibolem.github.io/SemanticDictionary_austereich/demo2.html)
 
-![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/b43452d2-3ab2-465f-ab69-ff8349353309)
+![image](https://github.com/user-attachments/assets/34573be5-d8c1-4a92-9145-9f9d835ffd38)
 
 
 [Ag](https://aibolem.github.io/SemanticDictionary_austereich/ag.html)
