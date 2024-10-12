@@ -16,7 +16,7 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 [$how©ase](https://aibolem.github.io/SemanticDictionary_austereich/showcase.html)
 
-![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/01ee20ff-b17c-4465-bbf8-026b2dbab884)
+![image](https://github.com/user-attachments/assets/891718c3-b48d-4122-981d-d7fc4da2bf74)
 
 
 
