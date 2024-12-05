@@ -36,6 +36,23 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 [il](https://aibolem.github.io/SemanticDictionary_austereich/il.html)
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/af21883f-d505-441a-aae7-b6c79c82ff29)
 
+```
+	// start the map in South-East England
+	mymap.setView(new L.LatLng(51.3, 0.7),9);
+	mymap.addLayer(osm);
+```
+
+# changed тО at 20241205 
+
+```
+
+// start the map in Wien AUSTEREICHT see: https://github.com/composarc/Ising-Model-WebGL/wiki/SemanticDictionary_austereich
+
+  | mymap.setView(new L.LatLng(48.168851, 16.304100),7);
+  | mymap.addLayer(osm);
+
+```
+
 [Wordmap](https://aibolem.github.io/SemanticDictionary_austereich/wordmap.html)
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/f988dc01-f009-4eba-adf9-221f1c72268d)
 
