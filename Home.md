@@ -48,7 +48,7 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 // start the map in Wien AUSTEREICHT see: https://github.com/composarc/Ising-Model-WebGL/wiki/SemanticDictionary_austereich
 
-  | mymap.setView(new L.LatLng(48.168851, 16.304100),7);
+  | mymap.setView(new L.LatLng(48.168851, 16.304100),5);
   | mymap.addLayer(osm);
 
 ```
