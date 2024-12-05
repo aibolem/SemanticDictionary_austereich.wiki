@@ -56,8 +56,28 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 ```
 
+# ⛢ uR჻ culturel rötter 𒋀𒀕𒆠 [LL ვIA](https://fr.wikipedia.org/wiki/Ll%C3%ADvia#/map/0)
+
+### se unter Wordmap screenschoot / skärmbild
+
 [Wordmap](https://aibolem.github.io/SemanticDictionary_austereich/wordmap.html)
 ![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/f988dc01-f009-4eba-adf9-221f1c72268d)
+
+Ed-I-II   Sumerian  [LLVIA](https://sv.wikipedia.org/wiki/Ll%C3%ADvia)
+
+![image](https://github.com/user-attachments/assets/673a50c6-2819-439b-aeb9-297e7bc34e17)
+
+
+## 🌃 unikt med formet av det lilla fönster i hjärnan, vilket i sitt türr pekar åt Ön middle i PARIS på det kartan, jet jag vill ej röra publiken, utan av mina vänner och нåтес©Лавæр [ნათესავებირ] ... ძველი იბანის ისტორია, რომელიც ღრუბლიაში იწერება ИВАН იმის გამო, რომ სიმბოლოები, ანუ как Йосиф Виссарионович ... 
+
+
+
+![image](https://github.com/user-attachments/assets/8321ffda-0dc8-47da-bce9-a722b7067a81)
+
+
+[ur](https://en.wikipedia.org/wiki/Ur)
+
+веბჼ
 
 ©reate font nåtӨ
 [e](https://aibolem.github.io/SemanticDictionary_austereich/e.html)
