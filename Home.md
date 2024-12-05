@@ -66,7 +66,8 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 ### se unter Wordmap screenschoot / skärmbild
 
 [Wordmap](https://aibolem.github.io/SemanticDictionary_austereich/wordmap.html)
-![image](https://github.com/aibolem/SemanticDictionary_austereich/assets/102619282/f988dc01-f009-4eba-adf9-221f1c72268d)
+![image](https://github.com/user-attachments/assets/72d050d8-7eea-477a-903e-d63f38c83b04)
+
 
 Ed-I-II   Sumerian  [LLVIA](https://sv.wikipedia.org/wiki/Ll%C3%ADvia)
 
