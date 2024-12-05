@@ -58,6 +58,11 @@ Welcome to the SemanticDictionary_austereich wiki! _austereich bedeuted _Au = au
 
 # ⛢ uR჻ culturel rötter 𒋀𒀕𒆠 [LL ვIA](https://fr.wikipedia.org/wiki/Ll%C3%ADvia#/map/0)
 
+## [UR](https://en.wikipedia.org/wiki/Ur)
+
+![image](https://github.com/user-attachments/assets/efb7b12f-3821-4ffb-b2de-bd72690eefe1)
+
+
 ### se unter Wordmap screenschoot / skärmbild
 
 [Wordmap](https://aibolem.github.io/SemanticDictionary_austereich/wordmap.html)
@@ -68,7 +73,7 @@ Ed-I-II   Sumerian  [LLVIA](https://sv.wikipedia.org/wiki/Ll%C3%ADvia)
 ![image](https://github.com/user-attachments/assets/673a50c6-2819-439b-aeb9-297e7bc34e17)
 
 
-## 🌃 unikt med formet av det lilla fönster i hjärnan (🏙 bild PARIS HJÄRNVÄg mellan 4 och 6 distriktsnummrar på bildet), vilket i sitt türr pekar åt Ön middle i PARIS på det kartan, jet jag vill ej röra publiken, utan av mina vänner och нåтес©Лавæр [ნათესავებირ] ... ძველი იბანის ისტორია, რომელიც ღრუბლიაში იწერება ИВАН იმის გამო, რომ სიმბოლოები, ანუ как Йосиф Виссарионович ... 
+## 🌃 unikt med formet av det lilla fönster i hjärnan (🏙 bild PARIS HJÄRNVÄg mellan 4 och 6 distriktsnummrar på bildet och med [UR](https://en.wikipedia.org/wiki/Ur) kontürfigure), vilket i sitt türr pekar åt Ön middle i PARIS på det kartan, jet jag vill ej röra publiken, utan av mina vänner och нåтес©Лавæр [ნათესავებირ] ... ძველი იბანის ისტორია, რომელიც ღრუბლიაში იწერება ИВАН იმის გამო, რომ სიმბოლოები, ანუ как Йосиф Виссарионович ... 
 
 # PARIS HJÄRNVÄg
 
