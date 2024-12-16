@@ -1,6 +1,11 @@
 [Welcome to the AibolemSemanticDictionary_austereich](https://github.com/aibolem/SemanticDictionary_austereich/wiki)
 
 
+https://aibolem.github.io/SemanticDictionary_austereich/demo2.html
+
+![image](https://github.com/user-attachments/assets/cb31e59f-5001-4baa-a0ad-51833988c69f)
+
+
 I explore Sumerian is my bargeneti© $©ientific language från Imeruli, mixed with other nordic AB© = АБВГД, like we know Д = 3АBОД, even nu©lear ₽lant by ex©lusive ЭнергиЯ® / energy ©reators Ломоносов (fysi©)  Мendeleiev (©hemiE). рокированных или ебернавакированных в мою деревню, село СиМонети и частично в Тбилиси от слово Tbli©A Mendeleiev, и не только вашего генетичесского отца, но уже объеденнённых с Европой и Япония®, мой мАЯRк, построенна моей семёй и банк, ПочтАмт знак и символ ₽ JÅ₽ön  ... и вашы падарки опять лежат по "полкам", а ведь был дан приказ праздновать BRAVOჼLjusia©. ჼАрионы сыграют решительную роль с объеденённой ჼაჼო = нано силой гравитации и каждая КнигиньЯ (kniginya) это почувствует получив знания естественным путём и отдав тоже (возможно мне, там многое и не нужно, я имунитети отдам а вы содержащее в вашых любрикантах так сказать! не зря же Лувр), прописанный в ней фрагмент естествознания  мм, проснёмся вместе! извиняюсь за прямоту высказывания мыслей!  Иракооля.
 
 [citat aded at 20241205 by Aibolem barionleg: At our grandparants KB DBÅRgdesign, AUSTEREICHT = Automatische Speech Tålkning Ereicht, && alternative beim ausererdischem societys, wir kommen att sagen: AUS TER E ICHT, da Ich egal zum Icht und Ichtiologischem begining av leben, oder wir glauben auf der jedem boplaneter war bessucht beim DBÅRgÅNAUTER und der Nordisches kulturrötter bevisar det, sovie Caucasisches Manuskrifter, då våra elter begravt, eller sytt, ordintegrerat ♐ etvas inom det! Icke många vet, att jag börjat att översätta till det Nordic det manuskriptet, men gärna att mina vänner ochså skulle göra det med mig! Vid gamle ålder det skulle vara perfectjobbet, men de syns ej tills nu! Som en av de säger, dom gick som bajs i flyggplanet (autoren av det fras menar flyggvackumtoastul) ...]
