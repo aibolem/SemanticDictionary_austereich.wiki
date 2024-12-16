@@ -10,7 +10,7 @@ http://5ko.free.fr/en/jul.php?y=4102
 
 ![image](https://github.com/user-attachments/assets/94cf30c2-5205-4fb1-bd0d-33e025316c85)
 
-
+https://aa.usno.navy.mil/calculated/juliandate?ID=AA&date=4102-10-10&era=BC&time=13%3A24%3A52&submit=Get+Date
  
 <html>
 <body>
