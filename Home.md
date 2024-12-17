@@ -5,6 +5,7 @@ https://aibolem.github.io/SemanticDictionary_austereich/demo2.html
 
 ![image](https://github.com/user-attachments/assets/cb31e59f-5001-4baa-a0ad-51833988c69f)
 
+font avalible: https://github.com/aibolem/SemanticDictionary_austereich/blob/master/fonts/NotoSansCuneiform-Regular.ttf
 
 I explore Sumerian is my bargeneti© $©ientific language från Imeruli, mixed with other nordic AB© = АБВГД, like we know Д = 3АBОД, even nu©lear ₽lant by ex©lusive ЭнергиЯ® / energy ©reators Ломоносов (fysi©)  Мendeleiev (©hemiE). рокированных или ебернавакированных в мою деревню, село СиМонети и частично в Тбилиси от слово Tbli©A Mendeleiev, и не только вашего генетичесского отца, но уже объеденнённых с Европой и Япония®, мой мАЯRк, построенна моей семёй и банк, ПочтАмт знак и символ ₽ JÅ₽ön  ... и вашы падарки опять лежат по "полкам", а ведь был дан приказ праздновать BRAVOჼLjusia©. ჼАрионы сыграют решительную роль с объеденённой ჼაჼო = нано силой гравитации и каждая КнигиньЯ (kniginya) это почувствует получив знания естественным путём и отдав тоже (возможно мне, там многое и не нужно, я имунитети отдам а вы содержащее в вашых любрикантах так сказать! не зря же Лувр), прописанный в ней фрагмент естествознания  мм, проснёмся вместе! извиняюсь за прямоту высказывания мыслей!  Иракооля.
 
