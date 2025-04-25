@@ -3,6 +3,8 @@
 
 https://aibolem.github.io/SemanticDictionary_austereich/demo2.html
 
+![image](https://github.com/user-attachments/assets/96827bd9-2908-4bea-8b83-6c052b1e217c)
+
 ![image](https://github.com/user-attachments/assets/cb31e59f-5001-4baa-a0ad-51833988c69f)
 
 font avalible: https://github.com/aibolem/SemanticDictionary_austereich/blob/master/fonts/NotoSansCuneiform-Regular.ttf
