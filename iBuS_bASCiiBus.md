@@ -1,5 +1,9 @@
 [Welcome to the bASCIiBus wiki!](https://github.com/uoxyc/bASCIiBus/wiki/Home/)
 
+# иВуз iBus
+
+# [Вуз](https://ru.wikipedia.org/wiki/Высшее_учебное_заведение)
+
 # [full wiki @ibus/ibus/wiki](https://github.com/ibus/ibus/wiki)
 
 # ![](http://ibus.github.io/images/logo.jpg) IBus - Intelligent Input Bus for Linux / Unix OS #
