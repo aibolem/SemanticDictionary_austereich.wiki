@@ -1,4 +1,4 @@
-[Welcome to the Aibolem_Semantic_Dictionary_Austereich](https://github.com/aibolem/SemanticDictionary_austereich/wiki)
+# 𒆟 [Welcome to the Aibolem_Semantic_Dictionary_Austereich](https://github.com/aibolem/SemanticDictionary_austereich/wiki)
 
 https://aibolem.github.io/SemanticDictionary_austereich/index.html
 
