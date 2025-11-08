@@ -180,3 +180,65 @@ What happens when I copy the character? The modified transliteration is copied
 I want to copy the unicode representation of the cuneiform character! : No problem! We provide a shortcut for this in JavaScript!
 Can I convert the modified transliteration to a common transliteration? Certainly, but not the other way around
 How does the modified transliteration differ from the common transliteration? Sign variant information is appended using v-Suffixes
+
+https://aibolem.github.io/SemanticDictionary_austereich/%E2%82%BDdF/Akkadian.pdf
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/491a9b8e-e118-412a-8351-288970a2ae8c" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/346c42bc-0faf-4937-9a7a-1176f2360610" />
+
+
+https://aibolem.github.io/SemanticDictionary_austereich/%E2%82%BDdF/EEMusic.pdf
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ddf42f46-9fb6-416d-8741-0df476f19e58" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b1cce4f4-f50a-4342-9d9c-98827f0ca86e" />
+
+
+# KRuK Musical NorrtactitoN (ИNOттАтµøჼ)
+
+https://barionleg.github.io/kruk/#/
+
+https://github.com/barionleg/kruk/wiki
+
+ait's gebauert (gebaut) Mocik 🎶 (Music are ARTZmedical frön db'Beigginind)
+
+
+
+
+https://aibolem.github.io/SemanticDictionary_austereich/₽dF/Sumerian%20cuneiform%20script%20and%20Sumerian%20language.pdf
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ccc559bc-49fc-49de-8c43-af22ac4c1bd0" />
+
+
+https://aibolem.github.io/SemanticDictionary_austereich/₽dF/Maya.pdf
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/08b2dfd1-cafa-45a6-ac0d-4007931ea0e5" />
+
+
+https://aibolem.github.io/SemanticDictionary_austereich/%E2%82%BDdF/Preview.pdf
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6d50b640-e9a6-459f-8ffe-c88cb75b6012" />
+
+
+https://aibolem.github.io/SemanticDictionary_austereich/%E2%82%BDdF/Textfonts.pdf
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/75d092cd-bba6-42e0-8612-880f3a9aa763" />
+
+
+
+https://aibolem.github.io/SemanticDictionary_austereich/%E2%82%BDdF/e7.pdf
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c2e68726-3322-4b56-b6b7-8ba276750ad4" />
+
+
+
+# CATALOgue
+
+https://aibolem.github.io/SemanticDictionary_austereich/showcase.html
+
+at higher image enlage height of canvas at row 451
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/179741ae-4365-4d62-844e-d38a91f8ab2a" />
+
+
+
+
