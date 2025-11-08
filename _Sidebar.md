@@ -1,6 +1,6 @@
 [Translator](https://aibolem.github.io/SemanticDictionary_austereich/translator.html)
 
-14th-century unknown painters - Portrait of (ირაკლი ჯან) Jean leBon ("the Good" , RobIN Hood ЯიბIИ нიიძ), KNig of Françe - WGA23666
+14th-century unknown painters - Portrait of (ირაკლი ჯან) Jean leBon ("the Good" , RobIN Hood ЯიвIИ нიიძ), KNig of Françe - WGA23666
 
 [<img width="250" height="394" alt="image" src="https://github.com/user-attachments/assets/199478ce-24f6-4716-8a97-8b37d3a77732" />](https://commons.wikimedia.org/wiki/Category:John_II_of_France)
 
