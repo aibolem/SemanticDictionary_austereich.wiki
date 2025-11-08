@@ -6,6 +6,6 @@
 
 ჯРα π°ჼ 
 
-[<img width="800" height="383" alt="image" src="https://github.com/user-attachments/assets/f0cacda7-6b3d-4c19-a6ca-c4419b2b9a74" />](https://en.wikipedia.org/wiki/Livre_tournois)
+[<img width="266" height="127" alt="image" src="https://github.com/user-attachments/assets/f0cacda7-6b3d-4c19-a6ca-c4419b2b9a74" />](https://en.wikipedia.org/wiki/Livre_tournois)
 
 20251108 (@тнет ДАуJouR Десе моп ПеР ₾Эㅎ)
